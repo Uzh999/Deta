@@ -72,3 +72,4 @@ export default defineConfig([
 ])
 ```
 # Deta
+# Deta-2
